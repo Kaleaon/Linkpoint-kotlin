@@ -15,6 +15,5 @@ include(
     ":ui",
     ":audio",
     ":assets",
-    ":android",
     ":batch-processor"
 )
