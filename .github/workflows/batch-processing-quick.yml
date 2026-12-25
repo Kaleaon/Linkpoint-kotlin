@@ -3,6 +3,9 @@
 
 name: Quick Batch Processing
 
+permissions:
+  contents: read
+
 on:
   # Allow manual triggering with options
   workflow_dispatch:
